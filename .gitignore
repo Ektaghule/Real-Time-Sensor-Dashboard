@@ -1,0 +1,8 @@
+kafka_2.12-3.7.0/
+spark-3.5.8-bin-hadoop3/
+output/
+checkpoint/
+__pycache__/
+*.pyc
+*.tgz
+*.zip

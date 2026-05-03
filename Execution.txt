@@ -1,0 +1,17 @@
+1. Start Zookeeper (Terminal 1)
+cd "D:\Study\AIDS\Sem-6\CC\Mini-Project\kafka_2.12-3.7.0"
+bin\windows\zookeeper-server-start.bat config\zookeeper.properties
+
+2. Start Kafka Server (Terminal 2)
+cd "D:\Study\AIDS\Sem-6\CC\Mini-Project\kafka_2.12-3.7.0"
+bin\windows\kafka-server-start.bat config\server.properties
+
+3.Create Topic (Terminal 3)
+cd "D:\Study\AIDS\Sem-6\CC\Mini-Project\kafka_2.12-3.7.0"
+bin\windows\kafka-topics.bat --create --topic sensor-data --bootstrap-server localhost:9092 --partitions 1 --replication-factor 1
+---Verify Kafka is Working
+bin\windows\kafka-topics.bat --list --bootstrap-server localhost:9092
+
+4.Run Producer (producer.py) = python producer.py
+5.Run Spark Consumer (consumer.py) = python consumer.py
+6.Run Dashboard (dashboard.py) = streamlit run dashboard.py
